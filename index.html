@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="身体DIYメソッドは、AI、動画プレイヤー、セルフ観察を使って身体知識を実践に接続するプロトタイプです。">
+  <title>身体DIYメソッド | Bodywork DIY</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="身体DIYメソッド トップへ">
+      <span class="brand-mark">BD</span>
+      <span>身体DIYメソッド</span>
+    </a>
+    <nav class="nav" aria-label="主要リンク">
+      <a href="#system">System</a>
+      <a href="#exercises">Exercises</a>
+      <a href="#links">Links</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Bodywork Engineering / Physical DIY Method</p>
+        <h1>AIと動画プレイヤーで、身体知識を実践に接続する</h1>
+        <p class="lead">
+          ボディワーク工学は、身体の使い方を曖昧な感覚論で終わらせず、LLMが扱える構造に整理し、
+          自分の体で試し、観察し、調整できるようにする実践体系です。
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="https://chatgpt.com/g/g-6a1befdc6c248191a2c329b9f4922d61-huisikarudiyturu" target="_blank" rel="noreferrer">フィジカルDIYツール GPTを開く</a>
+          <a class="button" href="https://honami341.github.io/lesson-player/" target="_blank" rel="noreferrer">lesson-playerを見る</a>
+        </div>
+      </div>
+      <div class="hero-panel" aria-label="プロトタイプ概要">
+        <div>
+          <span class="panel-label">Current focus</span>
+          <strong>身体相談から、体操、観察、再調整へ</strong>
+        </div>
+        <p>
+          チャットボットが相談を整理し、lesson-playerで体操を見ながら実践し、
+          delay-mirrorで自分の動きを確認する流れを作っています。
+        </p>
+      </div>
+    </section>
+
+    <section class="section problem">
+      <div class="section-head">
+        <p class="eyebrow">Problem</p>
+        <h2>身体知識は、言葉だけでは残りにくい</h2>
+      </div>
+      <p>
+        施術やレッスンで説明を受けても、家に帰ると何をどう練習すればよいか忘れてしまう。
+        体操を習慣化することも難しい。そこで、知識を説明で止めず、動画、セルフ観察、AIとの対話へ接続します。
+      </p>
+    </section>
+
+    <section class="section concept">
+      <div class="section-head">
+        <p class="eyebrow">Concept</p>
+        <h2>身体の中級者になる</h2>
+      </div>
+      <div class="concept-grid">
+        <p>
+          目標は、正解フォームを暗記することではありません。自分の体の状態を感じ、仮説を立て、
+          小さく実験し、体感変化を観察できるようになることです。
+        </p>
+        <ul class="keyword-list" aria-label="身体DIYメソッドのキーワード">
+          <li>深層ライン</li>
+          <li>シャーシ</li>
+          <li>補助線</li>
+          <li>モニタリング</li>
+          <li>参照点更新</li>
+          <li>デバフ解除</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="system">
+      <div class="section-head">
+        <p class="eyebrow">System</p>
+        <h2>チャットボット + 動画 + セルフ観察</h2>
+      </div>
+      <div class="cards three">
+        <article class="card">
+          <span class="card-kicker">01</span>
+          <h3>フィジカルDIYツール GPT</h3>
+          <p>身体相談を、行動負荷、体の使い方、観察ポイントに分けて整理します。診断ではなく、自分の体で試す入口を作ります。</p>
+          <a href="https://chatgpt.com/g/g-6a1befdc6c248191a2c329b9f4922d61-huisikarudiyturu" target="_blank" rel="noreferrer">GPTを開く</a>
+        </article>
+        <article class="card">
+          <span class="card-kicker">02</span>
+          <h3>lesson-player</h3>
+          <p>iPadやタブレット横画面で使う現行実用版。見本動画、ABリピート、遅延ミラーを統合しています。</p>
+          <a href="https://honami341.github.io/lesson-player/" target="_blank" rel="noreferrer">アプリを見る</a>
+        </article>
+        <article class="card">
+          <span class="card-kicker">03</span>
+          <h3>delay-mirror</h3>
+          <p>自分の動きを数秒遅れで見ます。主観的な身体感覚と客観映像を照合するための基礎ツールです。</p>
+          <a href="https://honami341.github.io/delay-mirror/" target="_blank" rel="noreferrer">アプリを見る</a>
+        </article>
+      </div>
+
+      <div class="screens">
+        <figure>
+          <img src="assets/lesson-player-screenshot.jpeg" alt="lesson-playerの画面。見本動画と遅延ミラーを横画面で並行して使う。">
+          <figcaption>lesson-player - 見本動画と遅延ミラーを横画面で使う現行実用版</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/delay-mirror-screenshot.jpeg" alt="delay-mirrorの画面。カメラ映像を指定秒数だけ遅れて表示する。">
+          <figcaption>delay-mirror - 自分の動きを数秒遅れで確認する原型</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="exercises">
+      <div class="section-head">
+        <p class="eyebrow">Exercises</p>
+        <h2>中核となる三つの体操</h2>
+      </div>
+      <div class="exercise-list">
+        <article class="exercise">
+          <img src="assets/hip_swing_infographic.png" alt="股関節スイング体操の図解">
+          <div>
+            <span class="card-kicker">Exercise 01</span>
+            <h3>股関節スイング</h3>
+            <p>股関節に上半身の重さを落とし、内もも、ハムストリング内側、坐骨、骨盤の連結を作る体操です。</p>
+            <ul>
+              <li>股関節に体重を落とす</li>
+              <li>脚と骨盤のつながりを作る</li>
+              <li>腰が立つ感覚につなげる</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="exercise">
+          <img src="assets/koshiwari_infographic.png" alt="腰割り、プリエ系体操の図解">
+          <div>
+            <span class="card-kicker">Exercise 02</span>
+            <h3>腰割り / プリエ</h3>
+            <p>股関節を奥に入れ、内ももを伸ばしながら、骨盤の奥が安定する位置を探す体操です。</p>
+            <ul>
+              <li>内転筋をアクティベートする</li>
+              <li>骨盤の奥の安定感を作る</li>
+              <li>仙骨、腰、背骨の土台を作る</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="exercise">
+          <img src="assets/balance_ball_forward_fold_infographic.png" alt="バランスボール前屈の図解">
+          <div>
+            <span class="card-kicker">Exercise 03</span>
+            <h3>バランスボール前屈</h3>
+            <p>ボールに上半身の重さを預け、背骨を支え続けている筋肉を休ませる脱力ワークです。</p>
+            <ul>
+              <li>首、肩、背中、腰を脱力させる</li>
+              <li>背骨まわりの緊張を休ませる</li>
+              <li>土台感を残したまま背骨をゆるめる</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+      <p class="note">
+        現時点では動画素材は未整備です。現在は画像資料を使って説明し、今後、画像と音声解説を組み合わせた動画教材へ展開する予定です。
+      </p>
+    </section>
+
+    <section class="section roadmap">
+      <div class="section-head">
+        <p class="eyebrow">Roadmap</p>
+        <h2>今後作りたいもの</h2>
+      </div>
+      <ol class="roadmap-list">
+        <li><span>1</span>身体知識チャットボット</li>
+        <li><span>2</span>lesson-playerとの体操動画連携</li>
+        <li><span>3</span>体操前後の体感記録</li>
+        <li><span>4</span>AIによるメニュー調整</li>
+        <li><span>5</span>身体DIYの習慣化支援</li>
+        <li><span>6</span>身体感覚を育てるゲーミフィケーション</li>
+      </ol>
+      <p>
+        ゲーミフィケーションは、ランキングや回数競争ではなく、身体マップ、体感チェック、今日の30秒体操、
+        できなかった日の再開支援などを想定しています。
+      </p>
+    </section>
+
+    <section class="section" id="links">
+      <div class="section-head">
+        <p class="eyebrow">Products / Links</p>
+        <h2>公開中のプロトタイプ</h2>
+      </div>
+      <div class="link-grid">
+        <a href="https://chatgpt.com/g/g-6a1befdc6c248191a2c329b9f4922d61-huisikarudiyturu" target="_blank" rel="noreferrer">
+          <strong>フィジカルDIYツール GPT</strong>
+          <span>身体相談を実践へつなぐチャットボット</span>
+        </a>
+        <a href="https://honami341.github.io/lesson-player/" target="_blank" rel="noreferrer">
+          <strong>lesson-player</strong>
+          <span>見本動画、ABリピート、遅延ミラーを統合</span>
+        </a>
+        <a href="https://honami341.github.io/delay-mirror/" target="_blank" rel="noreferrer">
+          <strong>delay-mirror</strong>
+          <span>自分の動きを数秒遅れで確認する</span>
+        </a>
+        <a href="https://github.com/honami341" target="_blank" rel="noreferrer">
+          <strong>GitHub</strong>
+          <span>公開リポジトリ一覧</span>
+        </a>
+        <a href="https://line.me/R/ti/p/@634ymhes" target="_blank" rel="noreferrer">
+          <strong>LINE会計レシートBot</strong>
+          <span>レシート記録の実用Bot</span>
+        </a>
+        <a href="https://honami341.github.io/keiko-player/" target="_blank" rel="noreferrer">
+          <strong>keiko-player</strong>
+          <span>統合前の中間試作</span>
+        </a>
+        <a href="https://honami341.github.io/youtube-ab-repeat/" target="_blank" rel="noreferrer">
+          <strong>youtube-ab-repeat</strong>
+          <span>ABリピートの原型</span>
+        </a>
+        <a href="https://honami341.github.io/kakeibo-minimum/" target="_blank" rel="noreferrer">
+          <strong>kakeibo-minimum</strong>
+          <span>LLMで明細分類する家計簿</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section caution">
+      <h2>扱う範囲</h2>
+      <p>
+        このページは、身体の使い方を学ぶための実践体系とプロトタイプの紹介です。医療行為や診断を提供するものではありません。
+        強いしびれ、麻痺、発熱、外傷後の痛み、排尿排便の異常がある場合は、医療機関で確認してください。
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>身体DIYメソッド / ボディワーク工学</span>
+    <a href="https://github.com/honami341/bodywork-diy" target="_blank" rel="noreferrer">GitHub repository</a>
+  </footer>
+</body>
+</html>
